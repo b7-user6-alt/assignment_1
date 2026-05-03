@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit cache
+.streamlit/
+
+# Env files
+.env
+
+# IDE / editor folders
+.vscode/
+.idea/
+*.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# ADK/MLflow and local runtime artifacts
+.adk/
+mlruns/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,28 @@
+{
+    "company_name": "Apple",
+    "stock_code": "AAPL",
+    "current_price": 280.14,
+    "price_change_7d": "+3.35%",
+    "price_change_30d": "+9.59%",
+    "fifty_two_week_high": 288.62,
+    "fifty_two_week_low": 193.25,
+    "news_summary": "Apple reported strong fiscal Q2 results, with revenue reaching $111.2 billion, a 17% increase year-over-year, and diluted earnings per share growing by 22% to $2.01. The company's earnings and revenue surpassed analysts' estimates, indicating robust performance. The stock has shown positive momentum, with a 2.71% rise in the past week and a 10.26% increase over the last month.",
+    "sentiment": "Positive",
+    "confidence_score": 0.9,
+    "people_names": [],
+    "places_names": [],
+    "other_companies_referred": [
+        "NASDAQ"
+    ],
+    "related_industries": [
+        "Technology",
+        "Consumer Electronics",
+        "Software",
+        "Digital Services",
+        "Semiconductors",
+        "Retail"
+    ],
+    "market_implications": "The strong earnings report and revenue beat are likely to boost investor confidence in Apple, potentially leading to continued positive stock performance in the near term. The sustained growth suggests strong demand for Apple's products and services, reinforcing its market position.",
+    "investment_recommendation": "Buy",
+    "recommendation_rationale": "Apple reported a significant earnings and revenue beat for its fiscal Q2, demonstrating strong financial health and growth. The stock has also shown positive price momentum over the last 7 and 30 days. These factors combined indicate a favorable outlook for investment."
+}
